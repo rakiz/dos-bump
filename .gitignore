@@ -1,0 +1,5 @@
+.*
+!.gitignore
+modern/build/
+*.pyc
+__pycache__/

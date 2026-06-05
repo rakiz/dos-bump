@@ -1,0 +1,11 @@
+@echo off
+cls
+echo Et ben attend un peu, tu vois pas que je compile !!! non mais des fois !!!
+rem I=> /Zi for debugging info <=I=> /zn for none <=I ml=case sensitive
+tasm /t /z /zi /ml /m9 GFx320.asm 
+rem /x = case sensitive ;  /d2 full debug info ; /omlt => /ox ?! /l=pmodew
+set WCL386=/od /x /3r /fpi87 /we /zq /d2
+wcl386 VGA.c gfx320.obj  
+rem pmwlite vga.exe /C4
+rem pmwsetup vga.exe /B0 /Q
+rem call clr.btm > nul
